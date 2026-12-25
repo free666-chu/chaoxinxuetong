@@ -13,7 +13,7 @@
 
 一段在浏览器控制台里运行的 JavaScript（IIFE），不是独立应用，也不调用任何平台私有接口。它的全部动作都发生在**你已经登录的课程播放页 DOM 上**：读取左侧课程目录树（`#coursetree`）、定位页面里的 `<video>`、设置倍速、处理暂停与卡住、视频结束后切到下一小节。
 
-脚本以单文件形式通过 [Releases](https://github.com/free666-chu/chaoxinxuetong/releases) 分发，仓库里不放构建产物。
+脚本以单文件形式通过 [Releases](https://github.com/free666-chu/xuexitong-auto-script/releases) 分发，仓库里不放构建产物。
 
 ## 它做哪些事
 
@@ -72,7 +72,7 @@
 ## 目录结构
 
 ```
-chaoxinxuetong/
+xuexitong-auto-script/
 ├── LICENSE               MIT 许可证
 └── （仓库不含源码目录，脚本通过 Releases 分发）
 
