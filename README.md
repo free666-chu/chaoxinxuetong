@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![single file](https://img.shields.io/badge/build-none-1f1f1f?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-0f9c3c?style=flat-square)
-![release](https://img.shields.io/badge/release-v2.3.3-D4AF37?style=flat-square)
+![release](https://img.shields.io/badge/release-v2.3.4-D4AF37?style=flat-square)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | 版本 | 形态 | 发行资产 | 说明 |
 | :-- | :-- | :-- | :-- |
+| [v2.3.4](https://github.com/free666-chu/xuexitong-auto-script/releases/tag/v2.3.4) | Windows 桌面托管程序 | `xuexitong-agent-2.3.4-lite.zip` · 20.00 MB | 托管开关默认关闭，开才刷；播放器与账号层重做 |
 | [v2.3.3](https://github.com/free666-chu/xuexitong-auto-script/releases/tag/v2.3.3) | Windows 桌面托管程序 | `xuexitong-agent-2.3.3-lite.zip` · 19.04 MB | 个人数据移出程序目录（`%LOCALAPPDATA%\XTAgent`）、自带字库 |
 | [v2.3.2](https://github.com/free666-chu/xuexitong-auto-script/releases/tag/v2.3.2) | Windows 桌面托管程序 | `xuexitong-agent-2.3.2-lite.zip` · 9.11 MB | 多视频小节与文档类任务点 |
 | [v2.3.1](https://github.com/free666-chu/xuexitong-auto-script/releases/tag/v2.3.1) | Windows 桌面托管程序 | `xuexitong-agent-2.3.1-lite.zip` · 9.09 MB | 一键补齐环境、题库缓存、重做循环 |
@@ -96,7 +97,7 @@ xuexitong-auto-script/
 Releases
 ├── 1.1.0
 │   └── 1.0.0.txt                  单文件脚本，约 28 KB
-├── v2.3.3`n│   └── xuexitong-agent-2.3.3-lite.zip 桌面托管程序（不含 runtime）`n├── v2.2.1 / v2.2.2
+├── v2.3.4`n│   └── xuexitong-agent-2.3.4-lite.zip 桌面托管程序（不含 runtime）`n├── v2.3.3`n│   └── xuexitong-agent-2.3.3-lite.zip 桌面托管程序（不含 runtime）`n├── v2.2.1 / v2.2.2
 │   └── xuexitong-agent-*.zip      桌面托管程序
 └── v2.3.1 / v2.3.2
     └── xuexitong-agent-*-lite.zip 桌面托管程序（不含 runtime）
